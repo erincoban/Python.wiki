@@ -1,4 +1,5 @@
-Python ile Programlamaya hoş geldiniz. 
+Python ile Programlamaya Hoş geldiniz. 
+
 
 Programlama Dilleri alt seviye, Orta Seviye ve Üst Seviye Olmak üzere üç sınıfa ayrılırlar. Python programlama kökenli olmayan kişilerinde programlama yapabilmesi amacıyla geliştirilmiş yüksek seviyeli, syntax’ı kolaylaştırılmış,  nesne yönelimli, yorumlamalı, birimsel (modüler) ve etkileşimli yüksek seviyeli bir programlama dilidir.
  Bir istatistik mezunu, bir mühendis, bir öğretmen, kursunu almak suretiyle python ile bir çok programı rahatlıkla geliştirebilir. 
